@@ -1,0 +1,22 @@
+{
+  "video": "source/interview.mp4",
+  "logo": null,
+  "out": "clips/interview.mp4",
+  "words": "work/interview.words.json",
+  "hook": "Write one short line\nthat makes people stay",
+  "hook_seconds": 3.5,
+  "segments": [
+    {"start": 12.4, "end": 20.0, "x": 0.5},
+    {"start": 25.1, "end": 33.0, "x": 0.3}
+  ],
+  "panels": [
+    {"at": 3.5, "lines": [
+      {"text": "Name of the speaker", "size": 78},
+      {"text": "Who they are, in a few words", "size": 52, "colour": "grey"}
+    ]},
+    {"at": 9, "lines": [
+      {"text": "One fact that adds something", "size": 62, "colour": "gold"},
+      {"text": "Source: where you checked it", "size": 38, "colour": "grey"}
+    ]}
+  ]
+}

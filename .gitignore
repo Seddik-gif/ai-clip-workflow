@@ -1,0 +1,7 @@
+source/
+work/
+clips/
+ranking/
+__pycache__/
+.venv/
+.env

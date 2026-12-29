@@ -1,0 +1,18 @@
+{
+  "video": "source/gameplay.mp4",
+  "logo": "source/logo.png",
+  "out": "clips/gameplay.mp4",
+  "fps": 60,
+  "background": "0E0E12",
+  "hook": "Start on the action,\nnever on a slow intro",
+  "hook_seconds": 2.5,
+  "segments": [
+    {"start": 30.0, "end": 38.0, "x": 0.5}
+  ],
+  "panels": [
+    {"at": 2.5, "lines": [
+      {"text": "What is happening here"},
+      {"text": "and why it matters", "colour": "gold"}
+    ]}
+  ]
+}
